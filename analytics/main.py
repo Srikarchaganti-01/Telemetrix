@@ -1,3 +1,4 @@
+from cli.lap_analysis import lap_analysis
 from cli.race_explorer import race_explorer
 from utils.data_loader import load_data
 
@@ -21,7 +22,8 @@ def main():
         showmainmenu()
         choice = input("\nEnter your choice: ")
         if choice == "1":race_explorer(data)
-        elif choice in ["2", "3", "4", "5", "6"]:print("\nFeature coming soon!")
+        elif choice == "2":lap_analysis(data)
+        elif choice in ["3", "4", "5", "6"]:print("\nFeature coming soon!")
         elif choice == "0":
             print("\nExiting Race Trace.")
             break
