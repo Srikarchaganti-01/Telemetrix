@@ -43,7 +43,7 @@ function Navbar() {
           Standings
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/results"
           className={({ isActive }) =>
             isActive
@@ -52,7 +52,7 @@ function Navbar() {
           }
         >
           Results
-        </NavLink>
+        </NavLink> */}
 
         {/* <NavLink
           to="/h2h"

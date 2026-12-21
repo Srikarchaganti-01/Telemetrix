@@ -4,7 +4,7 @@ const sections = [
   { id: "race", label: "Race Explorer" },
   { id: "laps", label: "Lap Analysis" },
   { id: "pitstops", label: "Pit Stops" },
-  { id: "championship", label: "Championship" },
+  // { id: "championship", label: "Championship" },
   { id: "drivers", label: "Driver Performance" },
 ];
 
