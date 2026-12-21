@@ -398,7 +398,7 @@ function LapAnalysis() {
             value={selectedRace}
             onChange={(e) => setSelectedRace(e.target.value)}
             disabled={racesLoading || races.length === 0}
-            className="w-full border border-gray-700 rounded-lg px-4 py-3 text-gray-400 outline-none focus:border-[#E10600]"
+            className="w-full border border-gray-700 rounded-lg px-4 py-3  text-gray-400 outline-none focus:border-[#E10600]"
           >
             {races.map((race) => (
               <option key={race.raceId} value={race.raceId}>
@@ -543,18 +543,18 @@ function LapAnalysis() {
 
             <div className="border border-gray-800 rounded-xl p-4 md:p-6">
               <div className="flex items-center gap-2 mb-5">
-                <span className="w-6 h-[3px] bg-[#E10600] rounded-full" />
+                <span className="w-6 h-0.75 bg-[#E10600] rounded-full" />
 
                 <span className="text-xs text-gray-400">
                   {analysis.driver.name}
                 </span>
 
-                <span className="w-6 h-[2px] bg-gray-600 rounded-full ml-4" />
+                <span className="w-6 h-0.5 bg-gray-600 rounded-full ml-4" />
 
                 <span className="text-xs text-gray-500">Other drivers</span>
               </div>
 
-              <div className="h-[420px] md:h-[500px]">
+              <div className="h-105 md:h-125">
                 {gridChart && (
                   <Line
                     data={gridChart}
@@ -585,7 +585,7 @@ function LapAnalysis() {
             />
 
             <div className="border border-gray-800 rounded-xl p-4 md:p-6">
-              <div className="h-[320px] md:h-[400px]">
+              <div className="h-80 md:h-100">
                 {lapTimeChart && (
                   <Line
                     data={lapTimeChart}
