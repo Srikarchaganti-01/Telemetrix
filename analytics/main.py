@@ -6,7 +6,6 @@ from cli.pitstop_analysis import pitstop_analysis
 from cli.race_explorer import race_explorer
 from utils.data_loader import load_data
 
-
 def showmainmenu():
     print("\n" + "=" * 55)
     print("                  RACE TRACE")

@@ -8,6 +8,7 @@ import Standings from "./Standings";
 import NotFound from "./NotFound";
 import DriverProfile from "./DriverProfile";
 import Test from "./Test";
+import RaceTrace from "./RaceTrace";
 export {
   Admin,
   H2H,
@@ -19,4 +20,5 @@ export {
   Standings,
   NotFound,
   Test,
+  RaceTrace,
 };

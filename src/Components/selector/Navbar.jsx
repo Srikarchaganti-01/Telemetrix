@@ -54,7 +54,7 @@ function Navbar() {
           Results
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/h2h"
           className={({ isActive }) =>
             isActive
@@ -63,6 +63,17 @@ function Navbar() {
           }
         >
           H2H
+        </NavLink> */}
+
+        <NavLink
+          to="/race-trace"
+          className={({ isActive }) =>
+            isActive
+              ? "text-[#E10600] border-b-2 border-[#E10600] pb-1"
+              : "text-gray-400 hover:text-[#E10600]"
+          }
+        >
+          Race Trace
         </NavLink>
 
         <NavLink

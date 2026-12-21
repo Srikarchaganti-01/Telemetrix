@@ -10,6 +10,7 @@ import {
   NotFound,
   DriverProfile,
   Test,
+  RaceTrace,
 } from "./Pages/index";
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
         <Route path="/driver/undefined" element={<NotFound />} />
         <Route path="/schedule" element={<Schedule />} />
         <Route path="/standings" element={<Standings />} />
+        <Route path="/race-trace" element={<RaceTrace />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
