@@ -1,6 +1,4 @@
-
 import pandas as pd
-
 
 def get_race_drivers(data, race_id):
     results = data["results"]
@@ -25,8 +23,6 @@ def get_race_drivers(data, race_id):
 
 
 def get_lap_time_seconds(laps):
-    """Convert recorded lap times into seconds."""
-
     laps = laps.copy()
     milliseconds = pd.to_numeric(laps["milliseconds"], errors="coerce")
     laps["lap_time_seconds"] = milliseconds / 1000

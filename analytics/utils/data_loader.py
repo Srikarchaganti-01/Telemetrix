@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import pandas as pd
 
@@ -23,13 +22,9 @@ FILES = {
 
 def load_data():
     data = {}
-
     for name, filename in FILES.items():
         path = DATA_DIR / filename
-
         if not path.exists():
             raise FileNotFoundError(f"Missing file: {path}")
-
         data[name] = pd.read_csv(path)
-
     return data
