@@ -1,4 +1,8 @@
+from cli.constructor_championship import constructor_championship
+from cli.driver_championship import driver_championship
+from cli.driver_performance import driver_performance
 from cli.lap_analysis import lap_analysis
+from cli.pitstop_analysis import pitstop_analysis
 from cli.race_explorer import race_explorer
 from utils.data_loader import load_data
 
@@ -23,7 +27,10 @@ def main():
         choice = input("\nEnter your choice: ")
         if choice == "1":race_explorer(data)
         elif choice == "2":lap_analysis(data)
-        elif choice in ["3", "4", "5", "6"]:print("\nFeature coming soon!")
+        elif choice == "3":pitstop_analysis(data)
+        elif choice == "4":driver_championship(data)
+        elif choice == "5":constructor_championship(data)
+        elif choice == "6":driver_performance(data)
         elif choice == "0":
             print("\nExiting Race Trace.")
             break
