@@ -32,3 +32,9 @@ export const getRaceLapDrivers = (raceId) =>
 
 export const getDriverLapAnalysis = (raceId, driverId) =>
   apiRequest(`/api/races/${raceId}/laps/${driverId}`);
+
+export const getPitstopDrivers = (raceId) =>
+  apiRequest(`/api/races/${raceId}/pitstops`);
+
+export const getDriverPitstopAnalysis = (raceId, driverId) =>
+  apiRequest(`/api/races/${raceId}/pitstops/${driverId}`);
