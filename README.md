@@ -14,7 +14,7 @@
 
 ## 🌐 Live Demo
 
-Website: https://telemetrix-srikarchaganti-01s-projects.vercel.app/
+Website: https://telemetrix-a6up.vercel.app/
 
 
 ---
